@@ -1,0 +1,28 @@
+﻿# Only these source and demo files belong in the GitHub handoff.
+/*
+!/.gitignore
+!/.gitattributes
+!/readme.md
+!/LICENSE
+!/code/
+!/samples/
+!/docs/
+
+/docs/*
+!/docs/handoff/
+/docs/handoff/*
+!/docs/handoff/General_Guide.pdf
+!/docs/handoff/Developer_Guide.pdf
+
+/code/*
+!/code/*.py
+
+/samples/*
+!/samples/normalization_demo.csv
+!/samples/demo/
+/samples/demo/*
+!/samples/demo/sparc_demo.csv
+
+# Generated Python files stay local even inside included folders.
+__pycache__/
+*.py[cod]
